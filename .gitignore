@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 模型文件 / 大文件(防止误推)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+checkpoints/
+models/
+
+# 日志和临时
+*.log
+tmp/
+temp/
+
+# 数据文件(如有大数据集请放外部)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+!example*.csv
